@@ -1,0 +1,66 @@
+AI-Powered Data Quality Monitor/
+│
+├── 📁 src/                          # Source code modules
+│   ├── __init__.py                 # Package initialization
+│   ├── data_loader.py              # CSV loading with Pandas
+│   ├── quality_detector.py         # Quality issue detection
+│   ├── ge_validator.py             # Great Expectations integration
+│   ├── gpt_analyzer.py             # GPT-4 API integration
+│   └── report_generator.py         # Report generation
+│
+├── 📁 examples/                     # Example datasets
+│   └── sample_data.csv             # Sample dataset with intentional issues
+│
+├── 📁 reports/                      # Generated reports (auto-created)
+│   ├── data_quality_report.md      # Main markdown report
+│   ├── missing_values.png          # Missing values visualization
+│   └── quality_score.png           # Quality score chart
+│
+├── 📄 main.py                      # CLI entry point
+├── 📄 streamlit_app.py             # Streamlit web UI
+├── 📄 config.py                    # Configuration settings
+├── 📄 test_example.py              # Installation test script
+│
+├── 📄 requirements.txt             # Python dependencies
+├── 📄 .gitignore                   # Git ignore rules
+│
+├── 📚 Documentation
+│   ├── README.md                   # Main documentation
+│   ├── ARCHITECTURE.md             # System architecture
+│   ├── QUICKSTART.md               # Quick start guide
+│   ├── SETUP_INSTRUCTIONS.md       # Detailed setup
+│   ├── PROJECT_SUMMARY.md          # Project overview
+│   └── PROJECT_STRUCTURE.txt       # This file
+│
+└── 🔧 Configuration
+    └── .env.example                # Environment variables template
+
+═══════════════════════════════════════════════════════════════
+
+KEY COMPONENTS:
+
+1. Data Loader (data_loader.py)
+   └─> Handles CSV file loading with multiple encoding support
+
+2. Quality Detector (quality_detector.py)
+   └─> Detects: missing values, duplicates, outliers, type issues
+
+3. GE Validator (ge_validator.py)
+   └─> Great Expectations integration for structured validation
+
+4. GPT Analyzer (gpt_analyzer.py)
+   └─> GPT-4 API for natural language analysis
+
+5. Report Generator (report_generator.py)
+   └─> Creates markdown reports with visualizations
+
+═══════════════════════════════════════════════════════════════
+
+USAGE:
+
+CLI:     python main.py examples/sample_data.csv
+Web UI:  streamlit run streamlit_app.py
+Test:    python test_example.py
+
+═══════════════════════════════════════════════════════════════
+

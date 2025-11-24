@@ -1,0 +1,27 @@
+id,name,age,email,salary,department,join_date,status
+1,John Doe,28,john.doe@example.com,75000,Engineering,2020-01-15,Active
+2,Jane Smith,35,jane.smith@example.com,85000,Marketing,2019-03-20,Active
+3,Bob Johnson,42,bob.j@example.com,95000,Sales,2018-06-10,Active
+4,Alice Brown,29,alice.brown@example.com,70000,Engineering,2021-02-14,Active
+5,Charlie Wilson,38,charlie.w@example.com,88000,Marketing,2019-11-05,Active
+6,Diana Prince,31,,72000,Engineering,2020-08-22,Active
+7,Edward Lee,45,edward.lee@example.com,102000,Sales,2017-04-30,Active
+8,Fiona Green,27,fiona.g@example.com,68000,HR,2021-05-10,Active
+9,George Black,50,george.black@example.com,115000,Sales,2016-09-15,Active
+10,Helen White,33,helen.white@example.com,78000,Marketing,2020-03-18,Active
+11,John Doe,28,john.doe@example.com,75000,Engineering,2020-01-15,Active
+12,Ian Gray,36,ian.gray@example.com,82000,Engineering,2019-07-12,Active
+13,Julia Brown,29,,71000,HR,2021-01-08,Active
+14,Kevin Park,41,kevin.park@example.com,98000,Sales,2018-02-25,Active
+15,Lisa Chen,26,lisa.chen@example.com,65000,Marketing,2021-09-01,Active
+16,Mike Davis,39,mike.davis@example.com,90000,Engineering,2019-04-14,Active
+17,Nina Patel,32,nina.patel@example.com,76000,HR,2020-07-20,Active
+18,Oscar Martinez,44,oscar.m@example.com,105000,Sales,2017-11-30,Active
+19,Patricia Kim,30,patricia.kim@example.com,74000,Marketing,2020-10-05,Active
+20,Quinn Taylor,37,quinn.taylor@example.com,86000,Engineering,2019-08-18,Active
+21,Rachel Adams,28,rachel.adams@example.com,69000,HR,2021-03-12,Active
+22,Sam Wilson,43,sam.wilson@example.com,101000,Sales,2018-01-20,Active
+23,Tina Moore,31,tina.moore@example.com,73000,Marketing,2020-06-15,Active
+24,Unknown User,999,unknown@example.com,500000,Unknown,1900-01-01,Inactive
+25,Valid User,25,valid@example.com,50000,Engineering,2022-01-01,Active
+
